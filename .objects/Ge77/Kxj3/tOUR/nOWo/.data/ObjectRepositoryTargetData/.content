@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="tPoi6J6I7Uaa4jCTQ02S9g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="consultaprocesos.ramajudicial.gov.co/Procesos/NombreRazonSocial" DesignTimeRectangle="677, 550, 515, 60" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='P' /&gt;" Guid="5c92c976-c939-4e1c-a7bc-85b093d24cd1" ScopeSelectorArgument="&lt;html app='firefox.exe' title='Consulta de Procesos por Nombre o Razón Social- Consejo Superior de la Judicatura' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="44c78da26611a148607f56692da01d59.jpg" xmlns="">0epx9wljw9EuU0VJtK3jV5A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

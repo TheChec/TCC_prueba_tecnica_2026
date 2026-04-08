@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="vvdYFlvGF0K7ulTDKC7Ebw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="consultaprocesos.ramajudicial.gov.co/Procesos/NombreRazonSocial" DesignTimeRectangle="462, 440, 200, 36" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-label='Consultar por nombre o razón social' tag='BUTTON' type='button' class='v-btn v-btn--is-elevated v-btn--has-bg theme--light v-size--default success mt-2 mx-2 font-weight-bold' aaname='Consultar' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='CONSULTAR' /&gt;" Guid="9483a61a-66e1-4f6d-ab5f-61575d2600ef" ScopeSelectorArgument="&lt;html app='firefox.exe' title='Consulta de Procesos por Nombre o Razón Social- Consejo Superior de la Judicatura' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="478, 450, 168, 17" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Consultar' class='v-btn__content' parentid='mainContent' tag='SPAN' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' check:innerText='CONSULTAR' /&gt;" Guid="90b97de0-b7f1-415f-aa92-3c3cd02b082a" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="62dcc6c7792713351e30d228eb3861bf.jpg" xmlns="">02d7XxuMQb0KKp1xH2NUYsQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

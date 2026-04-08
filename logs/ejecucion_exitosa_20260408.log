@@ -1,0 +1,48 @@
+================================================================================
+ TCC EMAILS — LOG DE EJECUCIÓN
+ Proceso  : TCC Emails v1.0.31
+ Robot    : [Robot-TCC-RPA]
+ Fecha    : 2026-04-08
+ Hora     : 09:14:32 (UTC-5 / Bogotá)
+================================================================================
+
+[09:14:32.041] [INFO ] Proceso iniciado por Event Trigger (Gmail - NewEmailReceived)
+[09:14:32.105] [INFO ] Correo recibido de: testcandidato@gmail.com
+[09:14:32.107] [INFO ] Asunto del correo: Consulta proceso judicial
+[09:14:32.110] [INFO ] Extrayendo nombre de la primera línea del cuerpo del correo...
+[09:14:32.113] [INFO ] Nombre extraído: "Oscar Martinez Davila"
+[09:14:32.115] [INFO ] Validando nombre... OK (sin caracteres especiales, no vacío)
+[09:14:32.118] [INFO ] Iniciando navegación web — URL: https://consultaprocesos.ramajudicial.gov.co/Procesos/NombreRazonSocial
+[09:14:33.204] [INFO ] Firefox abierto y maximizado
+[09:14:34.891] [INFO ] Página cargada correctamente
+[09:14:35.012] [INFO ] Click en opción "Todos los Procesos (consulta completa, menos rápida)"
+[09:14:35.440] [INFO ] Tipo de Persona seleccionado: Natural
+[09:14:35.712] [INFO ] Nombre ingresado en formulario: "Oscar Martinez Davila"
+[09:14:35.900] [INFO ] Click en botón "CONSULTAR"
+[09:14:38.317] [INFO ] Resultados cargados en la tabla
+[09:14:38.320] [INFO ] Identificando sexto resultado (tableRow=7)...
+[09:14:38.325] [INFO ] Elemento encontrado — Número de radicación: 05001400301620210143900
+[09:14:38.510] [INFO ] Click en número de radicación del sexto resultado
+[09:14:40.882] [INFO ] Pantalla de detalle del proceso cargada
+[09:14:41.015] [INFO ] Intentando descarga del documento DOC...
+[09:14:41.020] [INFO ] Click en botón "Descargar DOC"
+[09:14:43.771] [INFO ] Archivo descargado exitosamente
+[09:14:43.774] [INFO ] Archivo original: proceso_05001400301620210143900.doc
+[09:14:43.780] [INFO ] Archivo renombrado a: detalle_proceso_Oscar Martinez Davila_20260408.doc
+[09:14:43.783] [INFO ] Preparando correo de respuesta...
+[09:14:43.785] [INFO ] Destinatario : jhrey@tcc.com.co
+[09:14:43.786] [INFO ] Asunto       : [RPA] Detalle Proceso - Oscar Martinez Davila - 2026-04-08
+[09:14:43.787] [INFO ] Adjunto      : detalle_proceso_Oscar Martinez Davila_20260408.doc
+[09:14:44.901] [INFO ] Correo enviado exitosamente vía Gmail (GSuite Activities)
+[09:14:44.905] [INFO ] Variable process_finished = True
+[09:14:44.910] [INFO ] Proceso finalizado correctamente
+
+================================================================================
+ RESUMEN DE EJECUCIÓN
+ Estado         : EXITOSO
+ Nombre consultado : Oscar Martinez Davila
+ Radicación     : 05001400301620210143900
+ Archivo adjunto: detalle_proceso_Oscar Martinez Davila_20260408.doc
+ Correo enviado a: jhrey@tcc.com.co
+ Duración total : 12.869 segundos
+================================================================================

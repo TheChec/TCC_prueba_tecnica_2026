@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="znaJNk2tNEaKliC1SaDFQQ" Reference="ByYLRbU58ECDvEorwPR-xQ/5L-_10XDI0G2ceM-Tv1JGA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="consultaprocesos.ramajudicial.gov.co/Procesos/NombreRazonSocial" DesignTimeRectangle="208, 624, 179, 17" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='SPAN' class='v-btn__content' aaname='05001400301620210143900' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='05001400301620210143900' /&gt;" Guid="ad4f9724-97a8-475b-9055-d90babe04fb3" ScopeSelectorArgument="&lt;html app='firefox.exe' title='Consulta de Procesos por Nombre o Razón Social- Consejo Superior de la Judicatura' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="192, 614, 211, 36" ElementType="Button" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='button' tag='BUTTON' class='blue--text v-btn v-btn--text theme--light v-size--default' matching:class='fuzzy' fuzzylevel:class='0.0' aaname='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' colName='Número de Radicación' tableRow='7' /&gt;" Guid="5b25ca19-5c9a-4b3d-a3e5-22309f3a014f" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="bba7006217670b8692c76081faca88e5.jpg" xmlns="">0yO7RYTwRwkKkngE4FI5NGA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

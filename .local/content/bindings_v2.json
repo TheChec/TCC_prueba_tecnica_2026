@@ -1,0 +1,76 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "Email Received",
+      "activityId": "NewEmailReceived_2",
+      "resource": "EventTrigger",
+      "key": "df3d61c7-ff66-4343-8024-a74e61f355f4",
+      "id": "EventTriggerdf3d61c7-ff66-4343-8024-a74e61f355f4df3d61c7-ff66-4343-8024-a74e61f355f4False",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "df3d61c7-ff66-4343-8024-a74e61f355f4",
+          "isExpression": false,
+          "displayName": "Connection",
+          "description": "The connection to be used"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2",
+        "ActivityName": "Email Received",
+        "Connector": "uipath-google-gmail",
+        "FilterExpression": "(ParentFolders[?ID=='INBOX'])",
+        "ObjectName": "Message",
+        "Operation": "EMAIL_RECEIVED"
+      }
+    },
+    {
+      "activityDisplayName": "Email Received",
+      "activityId": "NewEmailReceived_2",
+      "resource": "Property",
+      "key": "df3d61c7-ff66-4343-8024-a74e61f355f4.Email Received",
+      "id": "Propertydf3d61c7-ff66-4343-8024-a74e61f355f4.Email ReceivedInboxFalseINBOXFalse",
+      "value": {
+        "ParentFolders[*].Name": {
+          "defaultValue": "Inbox",
+          "isExpression": false,
+          "displayName": "Email folder or label",
+          "description": "The folder where the email will arrive"
+        },
+        "ParentFolders[*].ID": {
+          "defaultValue": "INBOX",
+          "isExpression": false,
+          "displayName": "Folder ID",
+          "description": "The folder where the email will arrive"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.1",
+        "ActivityName": "Email Received",
+        "ObjectName": "Message",
+        "DisplayLabel": "ParentFolders[*].Name",
+        "ParentResourceKey": "EventTrigger.df3d61c7-ff66-4343-8024-a74e61f355f4"
+      }
+    },
+    {
+      "activityDisplayName": "Send Email",
+      "activityId": "SendEmailConnections_5",
+      "resource": "Connection",
+      "key": "df3d61c7-ff66-4343-8024-a74e61f355f4",
+      "id": "Connectiondf3d61c7-ff66-4343-8024-a74e61f355f4df3d61c7-ff66-4343-8024-a74e61f355f4False",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "df3d61c7-ff66-4343-8024-a74e61f355f4",
+          "isExpression": false,
+          "displayName": "Connection",
+          "description": "The connection to be used"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2",
+        "Connector": "uipath-google-gmail",
+        "UseConnectionService": "True"
+      }
+    }
+  ]
+}

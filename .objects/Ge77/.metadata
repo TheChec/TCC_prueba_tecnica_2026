@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Firefox Consulta de Procesos por Nombre o Razón Social- Consejo Superior de la Judicatu",
+  "Type": "App",
+  "Id": "Ge773C-9W0mNuwcWlnqVvQ",
+  "Reference": "ByYLRbU58ECDvEorwPR-xQ/Ge773C-9W0mNuwcWlnqVvQ",
+  "Created": "2026-04-05T21:51:53.4655258Z",
+  "Updated": "2026-04-05T21:51:53.4655258Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

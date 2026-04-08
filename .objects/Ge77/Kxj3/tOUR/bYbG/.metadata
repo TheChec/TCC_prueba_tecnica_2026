@@ -1,0 +1,14 @@
+﻿{
+  "Name": " Tipo de Persona",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "bYbGIKAEJkCkppO4DSCtZQ",
+  "Reference": "ByYLRbU58ECDvEorwPR-xQ/bYbGIKAEJkCkppO4DSCtZQ",
+  "ParentRef": "ByYLRbU58ECDvEorwPR-xQ/tOURqVRdWUSO-P5CXsUJiQ",
+  "Created": "2026-04-05T21:55:43.4793267Z",
+  "Updated": "2026-04-05T21:55:43.4793267Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Firefox Consulta de Procesos por Nombre o Raz",
+  "Type": "Screen",
+  "Id": "tOURqVRdWUSO-P5CXsUJiQ",
+  "Reference": "ByYLRbU58ECDvEorwPR-xQ/tOURqVRdWUSO-P5CXsUJiQ",
+  "ParentRef": "ByYLRbU58ECDvEorwPR-xQ/Kxj35M8D8kKMJCEtjJuYTQ",
+  "Created": "2026-04-05T21:51:53.5569452Z",
+  "Updated": "2026-04-05T21:51:53.5569452Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "El documento solicitado…(1)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "nOWo0ZcFoUiANNjdqhvsjg",
+  "Reference": "ByYLRbU58ECDvEorwPR-xQ/nOWo0ZcFoUiANNjdqhvsjg",
+  "ParentRef": "ByYLRbU58ECDvEorwPR-xQ/tOURqVRdWUSO-P5CXsUJiQ",
+  "Created": "2026-04-08T06:00:37.252576Z",
+  "Updated": "2026-04-08T06:00:37.252576Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "Name": "TCC Emails",
+  "ProjectType": "Process",
+  "Description": "TCC prueba tecnica",
+  "MainFile": "Main.xaml"
+}

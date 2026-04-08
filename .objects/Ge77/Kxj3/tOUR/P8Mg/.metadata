@@ -1,0 +1,14 @@
+﻿{
+  "Name": "La consulta no generó r…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "P8Mgfk1Z6EKbyGX5pxiLWg",
+  "Reference": "ByYLRbU58ECDvEorwPR-xQ/P8Mgfk1Z6EKbyGX5pxiLWg",
+  "ParentRef": "ByYLRbU58ECDvEorwPR-xQ/tOURqVRdWUSO-P5CXsUJiQ",
+  "Created": "2026-04-05T21:58:53.1372803Z",
+  "Updated": "2026-04-05T21:58:53.1372803Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Descargar CSV",
+  "Type": "Element",
+  "Id": "Zjo82j_2l0ejG-frYILeHg",
+  "Reference": "ByYLRbU58ECDvEorwPR-xQ/Zjo82j_2l0ejG-frYILeHg",
+  "ParentRef": "ByYLRbU58ECDvEorwPR-xQ/tOURqVRdWUSO-P5CXsUJiQ",
+  "Created": "2026-04-08T06:00:05.896456Z",
+  "Updated": "2026-04-08T06:00:05.896456Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

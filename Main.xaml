@@ -1,0 +1,888 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:si="clr-namespace:System.IO;assembly=System.Private.CoreLib" xmlns:snm="clr-namespace:System.Net.Mail;assembly=System.Net.Mail" xmlns:this="clr-namespace:" xmlns:uga="clr-namespace:UiPath.GSuite.Activities;assembly=UiPath.GSuite.Activities" xmlns:ugage="clr-namespace:UiPath.GSuite.Activities.Gmail.Enums;assembly=UiPath.GSuite.Activities" xmlns:ugagm="clr-namespace:UiPath.GSuite.Activities.Gmail.Models;assembly=UiPath.GSuite.Activities" xmlns:ugagt="clr-namespace:UiPath.GSuite.Activities.Gmail.Triggers;assembly=UiPath.GSuite.Activities" xmlns:ugm="clr-namespace:UiPath.GSuite.Models;assembly=UiPath.GSuite" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:upr="clr-namespace:UiPath.Platform.ResourceHandling;assembly=UiPath.Platform" xmlns:usau="clr-namespace:UiPath.Shared.Activities.Utils;assembly=UiPath.GSuite.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="UiPathEventConnector" Type="InArgument(x:String)" />
+    <x:Property Name="UiPathEvent" Type="InArgument(x:String)" />
+    <x:Property Name="UiPathEventObjectType" Type="InArgument(x:String)" />
+    <x:Property Name="UiPathEventObjectId" Type="InArgument(x:String)" />
+    <x:Property Name="UiPathAdditionalEventData" Type="InArgument(x:String)" />
+  </x:Members>
+  <this:Main.UiPathEventConnector>
+    <InArgument x:TypeArguments="x:String" />
+  </this:Main.UiPathEventConnector>
+  <this:Main.UiPathEvent>
+    <InArgument x:TypeArguments="x:String" />
+  </this:Main.UiPathEvent>
+  <this:Main.UiPathEventObjectType>
+    <InArgument x:TypeArguments="x:String" />
+  </this:Main.UiPathEventObjectType>
+  <this:Main.UiPathEventObjectId>
+    <InArgument x:TypeArguments="x:String" />
+  </this:Main.UiPathEventObjectId>
+  <this:Main.UiPathAdditionalEventData>
+    <InArgument x:TypeArguments="x:String" />
+  </this:Main.UiPathAdditionalEventData>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:ExpressionActivityEditor.ExpressionActivityEditor>C#</sap2010:ExpressionActivityEditor.ExpressionActivityEditor>
+  <sap:VirtualizedContainerService.HintSize>720,472</sap:VirtualizedContainerService.HintSize>
+  <sap2010:WorkflowViewState.IdRef>ActivityBuilder_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Text</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.Mail.Activities.IMAP.Filters</x:String>
+      <x:String>UiPath.Mail.Activities.Filters</x:String>
+      <x:String>UiPath.Mail.IMAP.Enums</x:String>
+      <x:String>UiPath.Mail.Activities.Utils</x:String>
+      <x:String>UiPath.Productivity.Activities.Diagnostics</x:String>
+      <x:String>UiPath.Mail.Activities.IMAP</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Shared.Activities.ConnectionService.Contracts</x:String>
+      <x:String>UiPath.Mail.Activities</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.Mail</x:String>
+      <x:String>UiPath.Mail.Activities.Enums</x:String>
+      <x:String>UiPath.Shared.Activities.Utils</x:String>
+      <x:String>UiPath.Mail.IMAP.Activities</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail.Enums</x:String>
+      <x:String>UiPath.Mail.SMTP.Activities</x:String>
+      <x:String>UiPath.Platform</x:String>
+      <x:String>UiPath.GSuite.Activities.Gmail.Models</x:String>
+      <x:String>UiPath.GSuite.Activities.Gmail.Filters</x:String>
+      <x:String>UiPath.GSuite.Activities.Filters</x:String>
+      <x:String>UiPath.GSuite.Gmail.Enums</x:String>
+      <x:String>UiPath.GSuite.Models</x:String>
+      <x:String>UiPath.Shared.Api.Google.Gmail.Models</x:String>
+      <x:String>UiPath.GSuite.Activities.Utilities</x:String>
+      <x:String>UiPath.GSuite.Activities.Gmail.Triggers</x:String>
+      <x:String>UiPath.GSuite.Activities</x:String>
+      <x:String>UiPath.GSuite</x:String>
+      <x:String>UiPath.GSuite.Activities.Gmail.Enums</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>UiPath.GSuite.Activities.Enums</x:String>
+      <x:String>UiPath.Shared.Api.Google.Gmail.Contracts</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+      <x:String>System.Text.RegularExpressions</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.CSharp</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.ServiceModel.Activities</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Web.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.Watcher</AssemblyReference>
+      <AssemblyReference>System.IO.Packaging</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.AccessControl</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.DriveInfo</AssemblyReference>
+      <AssemblyReference>UiPath.CodedWorkflows</AssemblyReference>
+      <AssemblyReference>UiPath.GSuite.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.GSuite</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Text.RegularExpressions</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence sap:VirtualizedContainerService.HintSize="1048,8696" sap2010:WorkflowViewState.IdRef="Sequence_3">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="snm:MailMessage" Name="mail_data" />
+      <Variable x:TypeArguments="x:String" Name="client_name" />
+      <Variable x:TypeArguments="x:String" Name="mail_tcc" />
+      <Variable x:TypeArguments="x:String" Name="mail_tcc_subject" />
+      <Variable x:TypeArguments="x:String" Name="mail_tcc_body" />
+      <Variable x:TypeArguments="si:FileInfo" Name="doc_file_client" />
+      <Variable x:TypeArguments="x:String" Name="new_name_doc_file" />
+      <Variable x:TypeArguments="x:String" Name="url_pag" />
+      <Variable x:TypeArguments="upr:IResource" Name="doc_file_renamed" />
+      <Variable x:TypeArguments="ui:UiElement" Name="click_element" />
+      <Variable x:TypeArguments="x:Boolean" Name="process_finished" />
+      <Variable x:TypeArguments="x:Boolean" Name="error_sequence" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ugagt:NewEmailReceived ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" Filter="{x:Null}" JobData="{x:Null}" AuthScopesInvalid="False" BrowserFolderId="INBOX" BrowserFolderName="Inbox" ConnectionId="df3d61c7-ff66-4343-8024-a74e61f355f4" DisplayName="Email Received" FilterExpression="(ParentFolders[?ID=='INBOX'])" sap:VirtualizedContainerService.HintSize="664,259" sap2010:WorkflowViewState.IdRef="NewEmailReceived_2" IncludeAttachments="False" MarkAsRead="False" UseConnectionService="True" WithAttachmentsOnly="False">
+      <ugagt:NewEmailReceived.Folder>
+        <ugagm:TriggerFolderArgument ConnectionDescriptor="{x:Null}" BrowserFolderId="INBOX" BrowserFolderName="Inbox" ConnectionKey="df3d61c7-ff66-4343-8024-a74e61f355f4" InputMode="Browse">
+          <ugagm:TriggerFolderArgument.Backup>
+            <usau:BackupSlot x:TypeArguments="ugage:FolderInputMode" StoredValue="Browse">
+              <usau:BackupSlot.BackupValues>
+                <scg:Dictionary x:TypeArguments="ugage:FolderInputMode, scg:List(x:Object)" />
+              </usau:BackupSlot.BackupValues>
+            </usau:BackupSlot>
+          </ugagm:TriggerFolderArgument.Backup>
+        </ugagm:TriggerFolderArgument>
+      </ugagt:NewEmailReceived.Folder>
+      <ugagt:NewEmailReceived.Result>
+        <OutArgument x:TypeArguments="ugm:GmailMessage">
+          <CSharpReference x:TypeArguments="ugm:GmailMessage" sap2010:WorkflowViewState.IdRef="CSharpReference`1_27">mail_data</CSharpReference>
+        </OutArgument>
+      </ugagt:NewEmailReceived.Result>
+      <ugagt:NewEmailReceived.UiPathEvent>
+        <InArgument x:TypeArguments="x:String">
+          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_116">UiPathEvent</CSharpValue>
+        </InArgument>
+      </ugagt:NewEmailReceived.UiPathEvent>
+      <ugagt:NewEmailReceived.UiPathEventConnector>
+        <InArgument x:TypeArguments="x:String">
+          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_115">UiPathEventConnector</CSharpValue>
+        </InArgument>
+      </ugagt:NewEmailReceived.UiPathEventConnector>
+      <ugagt:NewEmailReceived.UiPathEventObjectId>
+        <InArgument x:TypeArguments="x:String">
+          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_118">UiPathEventObjectId</CSharpValue>
+        </InArgument>
+      </ugagt:NewEmailReceived.UiPathEventObjectId>
+      <ugagt:NewEmailReceived.UiPathEventObjectType>
+        <InArgument x:TypeArguments="x:String">
+          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_117">UiPathEventObjectType</CSharpValue>
+        </InArgument>
+      </ugagt:NewEmailReceived.UiPathEventObjectType>
+    </ugagt:NewEmailReceived>
+    <Assign sap:VirtualizedContainerService.HintSize="664,175" sap2010:WorkflowViewState.IdRef="Assign_18">
+      <Assign.To>
+        <OutArgument x:TypeArguments="x:Boolean">
+          <CSharpReference x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpReference`1_29">error_sequence</CSharpReference>
+        </OutArgument>
+      </Assign.To>
+      <Assign.Value>
+        <InArgument x:TypeArguments="x:Boolean">False</InArgument>
+      </Assign.Value>
+    </Assign>
+    <Assign sap:VirtualizedContainerService.HintSize="664,175" sap2010:WorkflowViewState.IdRef="Assign_23">
+      <Assign.To>
+        <OutArgument x:TypeArguments="x:String">
+          <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_35">mail_tcc</CSharpReference>
+        </OutArgument>
+      </Assign.To>
+      <Assign.Value>
+        <InArgument x:TypeArguments="x:String">
+          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_133">"chechoosorio@hotmail.com"</CSharpValue>
+        </InArgument>
+      </Assign.Value>
+    </Assign>
+    <Assign sap:VirtualizedContainerService.HintSize="664,175" sap2010:WorkflowViewState.IdRef="Assign_24">
+      <Assign.To>
+        <OutArgument x:TypeArguments="x:String">
+          <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_36">url_pag</CSharpReference>
+        </OutArgument>
+      </Assign.To>
+      <Assign.Value>
+        <InArgument x:TypeArguments="x:String">
+          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_134">"https://consultaprocesos.ramajudicial.gov.co/Procesos/NombreRazonSocial"</CSharpValue>
+        </InArgument>
+      </Assign.Value>
+    </Assign>
+    <ui:InterruptibleWhile CurrentIndex="{x:Null}" DisplayName="While" sap:VirtualizedContainerService.HintSize="664,6992" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_1">
+      <ui:InterruptibleWhile.Body>
+        <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="662,6861" sap2010:WorkflowViewState.IdRef="Sequence_25">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <Assign sap:VirtualizedContainerService.HintSize="628,175" sap2010:WorkflowViewState.IdRef="Assign_2">
+            <Assign.To>
+              <OutArgument x:TypeArguments="x:String">
+                <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_4">client_name</CSharpReference>
+              </OutArgument>
+            </Assign.To>
+            <Assign.Value>
+              <InArgument x:TypeArguments="x:String">
+                <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_44">mail_data.Body.Split(new string[]{"\r\n"}, StringSplitOptions.None)[0].Trim()</CSharpValue>
+              </InArgument>
+            </Assign.Value>
+          </Assign>
+          <If sap:VirtualizedContainerService.HintSize="628,565" sap2010:WorkflowViewState.IdRef="If_1">
+            <If.Condition>
+              <InArgument x:TypeArguments="x:Boolean">
+                <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_129" xml:space="preserve">String.IsNullOrWhiteSpace(client_name) == true || 
+String.IsNullOrWhiteSpace(System.Text.RegularExpressions.Regex.Replace(client_name, @"[\\/:*?""&lt;&gt;|]", "").Trim()) == true</CSharpValue>
+              </InArgument>
+            </If.Condition>
+            <If.Then>
+              <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,401" sap2010:WorkflowViewState.IdRef="Sequence_24">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <Assign sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_20">
+                  <Assign.To>
+                    <OutArgument x:TypeArguments="x:String">
+                      <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_30">mail_tcc_body</CSharpReference>
+                    </OutArgument>
+                  </Assign.To>
+                  <Assign.Value>
+                    <InArgument x:TypeArguments="x:String">
+                      <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_121">"El nombre o razón social enviado, no es valido. Verificar si se envio vacio o si tiene caracteres especiales"</CSharpValue>
+                    </InArgument>
+                  </Assign.Value>
+                </Assign>
+                <Assign sap:VirtualizedContainerService.HintSize="416,166" sap2010:WorkflowViewState.IdRef="Assign_17">
+                  <Assign.To>
+                    <OutArgument x:TypeArguments="x:Boolean">
+                      <CSharpReference x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpReference`1_31">error_sequence</CSharpReference>
+                    </OutArgument>
+                  </Assign.To>
+                  <Assign.Value>
+                    <InArgument x:TypeArguments="x:Boolean">True</InArgument>
+                  </Assign.Value>
+                </Assign>
+              </Sequence>
+            </If.Then>
+            <If.Else>
+              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,25" sap2010:WorkflowViewState.IdRef="Sequence_23">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+              </Sequence>
+            </If.Else>
+          </If>
+          <Assign sap:VirtualizedContainerService.HintSize="628,175" sap2010:WorkflowViewState.IdRef="Assign_15">
+            <Assign.To>
+              <OutArgument x:TypeArguments="x:Boolean">
+                <CSharpReference x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpReference`1_23">process_finished</CSharpReference>
+              </OutArgument>
+            </Assign.To>
+            <Assign.Value>
+              <InArgument x:TypeArguments="x:Boolean">
+                <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_88">false</CSharpValue>
+              </InArgument>
+            </Assign.Value>
+          </Assign>
+          <ui:RetryScope LogRetriedExceptions="{x:Null}" RetriedExceptionsLogLevel="{x:Null}" DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="628,5886" sap2010:WorkflowViewState.IdRef="RetryScope_2" RetryInterval="00:00:05">
+            <ui:RetryScope.ActivityBody>
+              <ActivityAction>
+                <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="626,5607" sap2010:WorkflowViewState.IdRef="Sequence_19">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <uix:NApplicationCard AttachMode="SingleWindow" DisplayName="Firefox Consulta de Procesos por Nombre o Raz" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="592,5547" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="Simulate" ScopeGuid="c72ad868-c011-4df2-b001-85fc3970728e" Version="V2" WindowResize="Maximize">
+                    <uix:NApplicationCard.Body>
+                      <ActivityAction x:TypeArguments="x:Object">
+                        <ActivityAction.Argument>
+                          <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                        </ActivityAction.Argument>
+                        <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="590,5353" sap2010:WorkflowViewState.IdRef="Sequence_1">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click ''DIV''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="556,194" sap2010:WorkflowViewState.IdRef="NClick_2" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c72ad868-c011-4df2-b001-85fc3970728e" Version="V5">
+                            <uix:NClick.Target>
+                              <uix:TargetAnchorable BrowserURL="consultaprocesos.ramajudicial.gov.co/Procesos/NombreRazonSocial" CVScreenId="bcef9684-041b-4e9b-b5ef-fd002bb10de2" CvElementArea="391, 580, 28, 28" CvType="RadioButton" DesignTimeRectangle="389, 577, 34, 34" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='v-input--selection-controls__ripple' parentid='mainContent' tag='DIV' /&gt;" Guid="2a7719f3-f536-4462-91b5-b8387ed21b30" InformativeScreenshot="0a0e36ccbff73de6f12a2f51da7c9faf.jpg" ScopeSelectorArgument="&lt;html app='firefox.exe' title='Consulta de Procesos por Nombre o Razón Social- Consejo Superior de la Judicatura' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                    <uix:Target DesignTimeRectangle="426, 584, 545, 20" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Todos los Procesos (consulta completa, menos rápida)' tag='LABEL' type='' class='v-label theme--light' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Todos los Procesos (consulta completa, menos rápida)' /&gt;" Guid="79bbe34e-8232-4c8e-8697-12ea96d93261" SearchSteps="FuzzySelector" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NClick.Target>
+                          </uix:NClick>
+                          <uix:NSelectItem DisplayName="Select Item ' Tipo de Persona'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="556,195" sap2010:WorkflowViewState.IdRef="NSelectItem_1" Item="Natural" ScopeIdentifier="c72ad868-c011-4df2-b001-85fc3970728e" Version="V5">
+                            <uix:NSelectItem.Items>
+                              <scg:List x:TypeArguments="x:String" Capacity="2">
+                                <x:String>Natural</x:String>
+                                <x:String>Jurídica</x:String>
+                              </scg:List>
+                            </uix:NSelectItem.Items>
+                            <uix:NSelectItem.Target>
+                              <uix:TargetAnchorable BrowserURL="consultaprocesos.ramajudicial.gov.co/Procesos/NombreRazonSocial" ContentHash="xvxW0Yuihkqunst5w-McHQ" DesignTimeRectangle="361, 457, 619, 32" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='button' tag='DIV' /&gt;" Guid="df1a2fd7-04d3-4bc5-8b40-75b0f934c055" InformativeScreenshot="94990b78f01b31122e9dc41bfa211cbc.jpg" Reference="ByYLRbU58ECDvEorwPR-xQ/bYbGIKAEJkCkppO4DSCtZQ" ScopeSelectorArgument="&lt;html app='firefox.exe' title='Consulta de Procesos por Nombre o Razón Social- Consejo Superior de la Judicatura' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                            </uix:NSelectItem.Target>
+                          </uix:NSelectItem>
+                          <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="None" ClipboardMode="Never" DisplayName="Type Into ''* Nombre(s) Apellido o …''" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="556,246" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="c72ad868-c011-4df2-b001-85fc3970728e" Version="V5">
+                            <uix:NTypeInto.Target>
+                              <uix:TargetAnchorable BrowserURL="consultaprocesos.ramajudicial.gov.co/Procesos/NombreRazonSocial" DesignTimeRectangle="361, 425, 615, 32" DesignTimeScaleFactor="1" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='input-78' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='input-78' tag='INPUT' type='text' class='' aaname='* Nombre(s) Apellido o Razón Social' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' fuzzylevel:aaname='0.0' /&gt;" Guid="0afeaf25-8681-4504-b3b0-9a6c2fc44417" InformativeScreenshot="9d0d77e576aedaf50782b66925d9d5dd.jpg" ScopeSelectorArgument="&lt;html app='firefox.exe' title='Consulta de Procesos por Nombre o Razón Social- Consejo Superior de la Judicatura' /&gt;" SearchSteps="FuzzySelector" Version="V6">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                    <uix:Target DesignTimeRectangle="361, 431, 311, 20" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='* Nombre(s) Apellido o Razón Social' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='* Nombre(s) Apellido o Razón Social' tag='LABEL' type='' class='v-label theme--light' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='* Nombre(s) Apellido o Razón Social' /&gt;" Guid="d53efbfb-36d0-4943-99ae-d4d728b62d7f" SearchSteps="FuzzySelector" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                                <uix:TargetAnchorable.PointOffset>
+                                  <uix:PointOffset />
+                                </uix:TargetAnchorable.PointOffset>
+                              </uix:TargetAnchorable>
+                            </uix:NTypeInto.Target>
+                            <uix:NTypeInto.Text>
+                              <InArgument x:TypeArguments="x:String">
+                                <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_14">client_name.ToString()</CSharpValue>
+                              </InArgument>
+                            </uix:NTypeInto.Text>
+                            <uix:NTypeInto.VerifyOptions>
+                              <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                                <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                              </uix:VerifyExecutionTypeIntoOptions>
+                            </uix:NTypeInto.VerifyOptions>
+                          </uix:NTypeInto>
+                          <uix:NMouseScroll KeyModifiers="{x:Null}" Direction="Down" DisplayName="Mouse Scroll" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="556,315" sap2010:WorkflowViewState.IdRef="NMouseScroll_1" InteractionMode="HardwareEvents" MovementUnits="10" ScopeIdentifier="c72ad868-c011-4df2-b001-85fc3970728e" Version="V5">
+                            <uix:NMouseScroll.SearchedElement>
+                              <uix:SearchedElement>
+                                <uix:SearchedElement.InUiElement>
+                                  <InArgument x:TypeArguments="ui:UiElement" />
+                                </uix:SearchedElement.InUiElement>
+                                <uix:SearchedElement.OutUiElement>
+                                  <OutArgument x:TypeArguments="ui:UiElement" />
+                                </uix:SearchedElement.OutUiElement>
+                                <uix:SearchedElement.Target>
+                                  <uix:TargetAnchorable BrowserURL="consultaprocesos.ramajudicial.gov.co/Procesos/NombreRazonSocial" ContentHash="vvdYFlvGF0K7ulTDKC7Ebw" DesignTimeRectangle="462, 440, 200, 36" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-label='Consultar por nombre o razón social' tag='BUTTON' type='button' class='v-btn v-btn--is-elevated v-btn--has-bg theme--light v-size--default success mt-2 mx-2 font-weight-bold' aaname='Consultar' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='CONSULTAR' /&gt;" Guid="9483a61a-66e1-4f6d-ab5f-61575d2600ef" InformativeScreenshot="62dcc6c7792713351e30d228eb3861bf.jpg" Reference="ByYLRbU58ECDvEorwPR-xQ/DKdh7LRPXEi0ElCnM58tgg" ScopeSelectorArgument="&lt;html app='firefox.exe' title='Consulta de Procesos por Nombre o Razón Social- Consejo Superior de la Judicatura' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                                    <uix:TargetAnchorable.Anchors>
+                                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                        <uix:Target DesignTimeRectangle="478, 450, 168, 17" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Consultar' class='v-btn__content' parentid='mainContent' tag='SPAN' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' check:innerText='CONSULTAR' /&gt;" Guid="90b97de0-b7f1-415f-aa92-3c3cd02b082a" SearchSteps="FuzzySelector" />
+                                      </scg:List>
+                                    </uix:TargetAnchorable.Anchors>
+                                  </uix:TargetAnchorable>
+                                </uix:SearchedElement.Target>
+                                <uix:SearchedElement.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:SearchedElement.Timeout>
+                              </uix:SearchedElement>
+                            </uix:NMouseScroll.SearchedElement>
+                          </uix:NMouseScroll>
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click ''Consultar''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="556,194" sap2010:WorkflowViewState.IdRef="NClick_3" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c72ad868-c011-4df2-b001-85fc3970728e" Version="V5">
+                            <uix:NClick.Target>
+                              <uix:TargetAnchorable BrowserURL="consultaprocesos.ramajudicial.gov.co/Procesos/NombreRazonSocial" DesignTimeRectangle="478, 450, 168, 17" DesignTimeScaleFactor="1" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Consultar' class='v-btn__content' parentid='mainContent' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Consultar' class='v-btn__content' parentid='mainContent' tag='SPAN' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' check:innerText='CONSULTAR' /&gt;" Guid="9f593513-9fcd-4c0f-b429-1d8bc1b0e7e9" InformativeScreenshot="6b0c9628df799339de3bf772f22d5088.jpg" ScopeSelectorArgument="&lt;html app='firefox.exe' title='Consulta de Procesos por Nombre o Razón Social- Consejo Superior de la Judicatura' /&gt;" SearchSteps="FuzzySelector" Version="V6">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                    <uix:Target DesignTimeRectangle="462, 440, 200, 36" ElementType="Button" FullSelectorArgument="&lt;webctrl aria-label='Consultar por nombre o razón social' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl aria-label='Consultar por nombre o razón social' tag='BUTTON' type='button' class='v-btn v-btn--is-elevated v-btn--has-bg theme--light v-size--default success mt-2 mx-2 font-weight-bold' aaname='Consultar' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='CONSULTAR' /&gt;" Guid="b52cbced-f315-4be6-b06a-827e7db57e59" SearchSteps="FuzzySelector" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                                <uix:TargetAnchorable.PointOffset>
+                                  <uix:PointOffset />
+                                </uix:TargetAnchorable.PointOffset>
+                              </uix:TargetAnchorable>
+                            </uix:NClick.Target>
+                          </uix:NClick>
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Volver'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="556,194" sap2010:WorkflowViewState.IdRef="NClick_8" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c72ad868-c011-4df2-b001-85fc3970728e" Version="V5">
+                            <uix:NClick.Target>
+                              <uix:TargetAnchorable BrowserURL="consultaprocesos.ramajudicial.gov.co/Procesos/NombreRazonSocial" ContentHash="vfmSMdbFMEmyMLlOTdIEEw" DesignTimeRectangle="624, 470, 118, 17" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname=' Volver ' class='v-btn__content' parentid='app' tag='SPAN' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' check:innerText='VOLVER' /&gt;" Guid="973f5e8f-ea34-4ce4-a4d2-7301747f141b" InformativeScreenshot="876adc45f0c8f8d8f48fd42d4bad2962.jpg" Reference="ByYLRbU58ECDvEorwPR-xQ/EEk--N3QgkWTfDIn0neB7A" ScopeSelectorArgument="&lt;html app='firefox.exe' title='Consulta de Procesos por Nombre o Razón Social- Consejo Superior de la Judicatura' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                    <uix:Target DesignTimeRectangle="608, 461, 150, 36" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname=' Volver ' parentid='app' tag='BUTTON' type='button' class='v-btn v-btn--is-elevated v-btn--has-bg theme--dark v-size--default leading' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='VOLVER' /&gt;" Guid="0de231d1-7167-4043-a6ce-2c805b40796e" SearchSteps="FuzzySelector" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NClick.Target>
+                          </uix:NClick>
+                          <uix:NCheckState DisplayName="Check App State 'Descargar DOC(1)'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="556,3955" sap2010:WorkflowViewState.IdRef="NCheckState_3" ScopeIdentifier="c72ad868-c011-4df2-b001-85fc3970728e" Timeout="10" Version="V5">
+                            <uix:NCheckState.IfExists>
+                              <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="554,3218" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <ui:WaitUiElementAppear WaitActive="{x:Null}" WaitVisible="{x:Null}" DisplayName="Find Element 'SPAN'" sap:VirtualizedContainerService.HintSize="520,139" sap2010:WorkflowViewState.IdRef="WaitUiElementAppear_1">
+                                  <ui:WaitUiElementAppear.FoundElement>
+                                    <OutArgument x:TypeArguments="ui:UiElement">
+                                      <CSharpReference x:TypeArguments="ui:UiElement" sap2010:WorkflowViewState.IdRef="CSharpReference`1_22">click_element</CSharpReference>
+                                    </OutArgument>
+                                  </ui:WaitUiElementAppear.FoundElement>
+                                  <ui:WaitUiElementAppear.Target>
+                                    <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="8ea056b6-2eac-4cea-a832-db69806be790" InformativeScreenshot="e45bff9820339dd1270ab5c21a13eedc" Selector="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='7' tag='TD' idx='2' /&gt;&lt;webctrl tag='SPAN' /&gt;">
+                                      <ui:Target.TimeoutMS>
+                                        <InArgument x:TypeArguments="x:Int32" />
+                                      </ui:Target.TimeoutMS>
+                                      <ui:Target.WaitForReady>
+                                        <InArgument x:TypeArguments="ui:WaitForReady" />
+                                      </ui:Target.WaitForReady>
+                                    </ui:Target>
+                                  </ui:WaitUiElementAppear.Target>
+                                </ui:WaitUiElementAppear>
+                                <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click '05001400301620210143900'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="520,231" sap2010:WorkflowViewState.IdRef="NClick_7" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c72ad868-c011-4df2-b001-85fc3970728e" Version="V5">
+                                  <uix:NClick.InUiElement>
+                                    <InArgument x:TypeArguments="ui:UiElement">
+                                      <CSharpValue x:TypeArguments="ui:UiElement" sap2010:WorkflowViewState.IdRef="CSharpValue`1_81">click_element</CSharpValue>
+                                    </InArgument>
+                                  </uix:NClick.InUiElement>
+                                  <uix:NClick.Target>
+                                    <uix:TargetAnchorable BrowserURL="consultaprocesos.ramajudicial.gov.co/Procesos/NombreRazonSocial" ContentHash="znaJNk2tNEaKliC1SaDFQQ" DesignTimeRectangle="208, 336, 179, 17" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='SPAN' class='v-btn__content' aaname='05001400301620210143900' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='05001400301620210143900' /&gt;" Guid="ad4f9724-97a8-475b-9055-d90babe04fb3" InformativeScreenshot="bba7006217670b8692c76081faca88e5.jpg" Reference="ByYLRbU58ECDvEorwPR-xQ/5L-_10XDI0G2ceM-Tv1JGA" ScopeSelectorArgument="&lt;html app='firefox.exe' title='Consulta de Procesos por Nombre o Razón Social- Consejo Superior de la Judicatura' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                                      <uix:TargetAnchorable.Anchors>
+                                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                          <uix:Target DesignTimeRectangle="192, 326, 211, 36" ElementType="Button" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='button' tag='BUTTON' class='blue--text v-btn v-btn--text theme--light v-size--default' matching:class='fuzzy' fuzzylevel:class='0.0' aaname='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' colName='Número de Radicación' tableRow='7' /&gt;" Guid="5b25ca19-5c9a-4b3d-a3e5-22309f3a014f" SearchSteps="FuzzySelector" />
+                                        </scg:List>
+                                      </uix:TargetAnchorable.Anchors>
+                                    </uix:TargetAnchorable>
+                                  </uix:NClick.Target>
+                                </uix:NClick>
+                                <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="520,123" sap2010:WorkflowViewState.IdRef="Delay_2" />
+                                <ui:GetLastDownloadedFile FileResource="{x:Null}" IgnoreFiles="{x:Null}" DisplayName="Wait for Download" sap:VirtualizedContainerService.HintSize="520,1258" sap2010:WorkflowViewState.IdRef="GetLastDownloadedFile_2" Timeout="10">
+                                  <ui:GetLastDownloadedFile.Body>
+                                    <ActivityAction>
+                                      <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="486,966" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                        <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'SPAN'" sap:VirtualizedContainerService.HintSize="452,139" sap2010:WorkflowViewState.IdRef="Click_2" KeyModifiers="None" MouseButton="BTN_LEFT">
+                                          <ui:Click.CursorPosition>
+                                            <ui:CursorPosition Position="Center">
+                                              <ui:CursorPosition.OffsetX>
+                                                <InArgument x:TypeArguments="x:Int32" />
+                                              </ui:CursorPosition.OffsetX>
+                                              <ui:CursorPosition.OffsetY>
+                                                <InArgument x:TypeArguments="x:Int32" />
+                                              </ui:CursorPosition.OffsetY>
+                                            </ui:CursorPosition>
+                                          </ui:Click.CursorPosition>
+                                          <ui:Click.Target>
+                                            <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="6c2d482f-3fe1-4054-9e27-9a76c06577ba" InformativeScreenshot="4ab7b225514685ce5e05c531a2f89418" Selector="&lt;webctrl aaname='Descargar DOC ' class='v-btn__content' parentid='mainContent' tag='SPAN' /&gt;">
+                                              <ui:Target.TimeoutMS>
+                                                <InArgument x:TypeArguments="x:Int32" />
+                                              </ui:Target.TimeoutMS>
+                                              <ui:Target.WaitForReady>
+                                                <InArgument x:TypeArguments="ui:WaitForReady" />
+                                              </ui:Target.WaitForReady>
+                                            </ui:Target>
+                                          </ui:Click.Target>
+                                        </ui:Click>
+                                        <uix:NCheckState DisplayName="Check App State 'El documento solicitado…'" EnableIfNotExists="False" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="452,767" sap2010:WorkflowViewState.IdRef="NCheckState_2" ScopeIdentifier="c72ad868-c011-4df2-b001-85fc3970728e" Timeout="2" Version="V5">
+                                          <uix:NCheckState.IfExists>
+                                            <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="450,439" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                                              <sap:WorkflowViewStateService.ViewState>
+                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                </scg:Dictionary>
+                                              </sap:WorkflowViewStateService.ViewState>
+                                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Volver(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,194" sap2010:WorkflowViewState.IdRef="NClick_10" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c72ad868-c011-4df2-b001-85fc3970728e" Version="V5">
+                                                <uix:NClick.Target>
+                                                  <uix:TargetAnchorable BrowserURL="consultaprocesos.ramajudicial.gov.co/Procesos/NombreRazonSocial" ContentHash="fQLFrOI8CEym_l7v69SxlA" DesignTimeRectangle="846, 672, 147, 21" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname=' Volver ' class='v-btn__content' parentid='app' tag='SPAN' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' check:innerText='VOLVER' /&gt;" Guid="48f282d6-2443-43c6-9b1a-b3c1154b50bc" InformativeScreenshot="6748b83f57ca98d02c619870f61abeae.jpg" Reference="ByYLRbU58ECDvEorwPR-xQ/LoUgGh3gHUyHbDTlaQS4tg" ScopeSelectorArgument="&lt;html app='firefox.exe' title='Consulta de Procesos por Nombre o Razón Social- Consejo Superior de la Judicatura' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                                                    <uix:TargetAnchorable.Anchors>
+                                                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                        <uix:Target DesignTimeRectangle="826, 660, 187, 45" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname=' Volver ' parentid='app' tag='BUTTON' type='button' class='v-btn v-btn--is-elevated v-btn--has-bg theme--dark v-size--default leading' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='VOLVER' /&gt;" Guid="bd6d4183-a890-48a5-a75f-574e27f48bd9" SearchSteps="FuzzySelector" />
+                                                      </scg:List>
+                                                    </uix:TargetAnchorable.Anchors>
+                                                  </uix:TargetAnchorable>
+                                                </uix:NClick.Target>
+                                              </uix:NClick>
+                                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Descargar CSV'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,185" sap2010:WorkflowViewState.IdRef="NClick_9" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c72ad868-c011-4df2-b001-85fc3970728e" Version="V5">
+                                                <uix:NClick.Target>
+                                                  <uix:TargetAnchorable BrowserURL="consultaprocesos.ramajudicial.gov.co/Procesos/NombreRazonSocial" ContentHash="7rDM0ZZtk0W73kBilk9tFw" DesignTimeRectangle="941, 265, 165, 45" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Descargar CSV ' class='v-btn__content' parentid='mainContent' tag='SPAN' /&gt;" Guid="dbebca34-0dab-4930-99e8-44a7dcc9cfdb" InformativeScreenshot="e59e0de237519b86a48db8c10bf13143.jpg" Reference="ByYLRbU58ECDvEorwPR-xQ/Zjo82j_2l0ejG-frYILeHg" ScopeSelectorArgument="&lt;html app='firefox.exe' title='Consulta de Procesos por Nombre o Razón Social- Consejo Superior de la Judicatura' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                </uix:NClick.Target>
+                                              </uix:NClick>
+                                            </Sequence>
+                                          </uix:NCheckState.IfExists>
+                                          <uix:NCheckState.IfNotExists>
+                                            <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="450,90" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                                              <sap:WorkflowViewStateService.ViewState>
+                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                </scg:Dictionary>
+                                              </sap:WorkflowViewStateService.ViewState>
+                                            </Sequence>
+                                          </uix:NCheckState.IfNotExists>
+                                          <uix:NCheckState.Target>
+                                            <uix:TargetAnchorable BrowserURL="consultaprocesos.ramajudicial.gov.co/Procesos/NombreRazonSocial" ContentHash="o7kn6BgGgEijjzIoz7kaEQ" DesignTimeRectangle="489, 352, 412, 48" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='P' /&gt;" Guid="f093eefd-70d2-4386-9c36-e1604faa8310" InformativeScreenshot="d6de50a939d8daaca56e9805c441b94e.jpg" Reference="ByYLRbU58ECDvEorwPR-xQ/iOShMvX50UCRsTvg_Th3kw" ScopeSelectorArgument="&lt;html app='firefox.exe' title='Consulta de Procesos por Nombre o Razón Social- Consejo Superior de la Judicatura' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                          </uix:NCheckState.Target>
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </uix:NCheckState>
+                                      </Sequence>
+                                    </ActivityAction>
+                                  </ui:GetLastDownloadedFile.Body>
+                                  <ui:GetLastDownloadedFile.DownloadFolder>
+                                    <InArgument x:TypeArguments="x:String">
+                                      <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_91">System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "Downloads")</CSharpValue>
+                                    </InArgument>
+                                  </ui:GetLastDownloadedFile.DownloadFolder>
+                                  <ui:GetLastDownloadedFile.File>
+                                    <OutArgument x:TypeArguments="si:FileInfo">
+                                      <CSharpReference x:TypeArguments="si:FileInfo" sap2010:WorkflowViewState.IdRef="CSharpReference`1_14">doc_file_client</CSharpReference>
+                                    </OutArgument>
+                                  </ui:GetLastDownloadedFile.File>
+                                </ui:GetLastDownloadedFile>
+                                <Assign sap:VirtualizedContainerService.HintSize="520,175" sap2010:WorkflowViewState.IdRef="Assign_8">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">
+                                      <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_15">new_name_doc_file</CSharpReference>
+                                    </OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">
+                                      <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_51">"detalle_proceso_" + client_name + "_" + DateTime.Now.ToString("yyyyMMdd") + doc_file_client.Extension</CSharpValue>
+                                    </InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                                <ui:RenameFileX FileResource="{x:Null}" DisplayName="Rename File" sap:VirtualizedContainerService.HintSize="520,223" sap2010:WorkflowViewState.IdRef="RenameFileX_2" KeepExtension="False">
+                                  <ui:RenameFileX.FilePath>
+                                    <InArgument x:TypeArguments="x:String">
+                                      <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_52">doc_file_client.FullName</CSharpValue>
+                                    </InArgument>
+                                  </ui:RenameFileX.FilePath>
+                                  <ui:RenameFileX.NewName>
+                                    <InArgument x:TypeArguments="x:String">
+                                      <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_53">new_name_doc_file</CSharpValue>
+                                    </InArgument>
+                                  </ui:RenameFileX.NewName>
+                                  <ui:RenameFileX.OutputFileResource>
+                                    <OutArgument x:TypeArguments="upr:IResource">
+                                      <CSharpReference x:TypeArguments="upr:IResource" sap2010:WorkflowViewState.IdRef="CSharpReference`1_16">doc_file_renamed</CSharpReference>
+                                    </OutArgument>
+                                  </ui:RenameFileX.OutputFileResource>
+                                </ui:RenameFileX>
+                                <Assign sap:VirtualizedContainerService.HintSize="520,175" sap2010:WorkflowViewState.IdRef="Assign_10">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">
+                                      <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_17">mail_tcc_subject</CSharpReference>
+                                    </OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">
+                                      <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_54">"[RPA] Detalle Proceso - " + client_name.ToString() + " - " + DateTime.Now.ToString("yyyyMMdd")</CSharpValue>
+                                    </InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                                <Assign sap:VirtualizedContainerService.HintSize="520,175" sap2010:WorkflowViewState.IdRef="Assign_11">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">
+                                      <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_18">mail_tcc_body</CSharpReference>
+                                    </OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">
+                                      <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_55">client_name.ToString() + url_pag + DateTime.Now</CSharpValue>
+                                    </InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                                <uga:SendEmailConnections ArgumentAttachmentPaths="{x:Null}" ArgumentAttachments="{x:Null}" AttachmentPaths="{x:Null}" Bcc="{x:Null}" Cc="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" ReplyTo="{x:Null}" SingleAttachment="{x:Null}" TextBody="{x:Null}" AttachmentInputMode="UseExisting" AuthScopesInvalid="False" ConnectionId="df3d61c7-ff66-4343-8024-a74e61f355f4" DisplayName="Send Email" sap:VirtualizedContainerService.HintSize="520,493" sap2010:WorkflowViewState.IdRef="SendEmailConnections_5" Importance="Normal" InputType="HTML" SaveAsDraft="True" UseConnectionService="True">
+                                  <uga:SendEmailConnections.Attachments>
+                                    <InArgument x:TypeArguments="scg:IEnumerable(upr:IResource)">
+                                      <CSharpValue x:TypeArguments="scg:IEnumerable(upr:IResource)" sap2010:WorkflowViewState.IdRef="CSharpValue`1_64">new List&lt;UiPath.Platform.ResourceHandling.IResource&gt; { doc_file_renamed }</CSharpValue>
+                                    </InArgument>
+                                  </uga:SendEmailConnections.Attachments>
+                                  <uga:SendEmailConnections.AttachmentsBackup>
+                                    <usau:BackupSlot x:TypeArguments="ugage:AttachmentInputMode" StoredValue="UseExisting">
+                                      <usau:BackupSlot.BackupValues>
+                                        <scg:Dictionary x:TypeArguments="ugage:AttachmentInputMode, scg:List(x:Object)" />
+                                      </usau:BackupSlot.BackupValues>
+                                    </usau:BackupSlot>
+                                  </uga:SendEmailConnections.AttachmentsBackup>
+                                  <uga:SendEmailConnections.Body>
+                                    <InArgument x:TypeArguments="x:String">
+                                      <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_63">mail_tcc_body</CSharpValue>
+                                    </InArgument>
+                                  </uga:SendEmailConnections.Body>
+                                  <uga:SendEmailConnections.InputTypeBackup>
+                                    <usau:BackupSlot x:TypeArguments="ugage:BodyInputType" StoredValue="HTML">
+                                      <usau:BackupSlot.BackupValues>
+                                        <scg:Dictionary x:TypeArguments="ugage:BodyInputType, scg:List(x:Object)" />
+                                      </usau:BackupSlot.BackupValues>
+                                    </usau:BackupSlot>
+                                  </uga:SendEmailConnections.InputTypeBackup>
+                                  <uga:SendEmailConnections.Subject>
+                                    <InArgument x:TypeArguments="x:String">
+                                      <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_107">mail_tcc_subject.ToString()</CSharpValue>
+                                    </InArgument>
+                                  </uga:SendEmailConnections.Subject>
+                                  <uga:SendEmailConnections.To>
+                                    <InArgument x:TypeArguments="scg:IEnumerable(x:String)">
+                                      <CSharpValue x:TypeArguments="scg:IEnumerable(x:String)" sap2010:WorkflowViewState.IdRef="CSharpValue`1_106">new List&lt;string&gt; { mail_tcc }</CSharpValue>
+                                    </InArgument>
+                                  </uga:SendEmailConnections.To>
+                                </uga:SendEmailConnections>
+                                <Assign sap:VirtualizedContainerService.HintSize="520,166" sap2010:WorkflowViewState.IdRef="Assign_14">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:Boolean">
+                                      <CSharpReference x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpReference`1_24">process_finished</CSharpReference>
+                                    </OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:Boolean">True</InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                              </Sequence>
+                            </uix:NCheckState.IfExists>
+                            <uix:NCheckState.IfNotExists>
+                              <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="554,401" sap2010:WorkflowViewState.IdRef="Sequence_13">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <Assign sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_13">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">
+                                      <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_21">mail_tcc_body</CSharpReference>
+                                    </OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">
+                                      <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_74">"No se encontro registros"</CSharpValue>
+                                    </InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                                <Assign sap:VirtualizedContainerService.HintSize="416,166" sap2010:WorkflowViewState.IdRef="Assign_22">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:Boolean">
+                                      <CSharpReference x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpReference`1_33">error_sequence</CSharpReference>
+                                    </OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:Boolean">
+                                      <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_130">true</CSharpValue>
+                                    </InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                              </Sequence>
+                            </uix:NCheckState.IfNotExists>
+                            <uix:NCheckState.Target>
+                              <uix:TargetAnchorable BrowserURL="consultaprocesos.ramajudicial.gov.co/Procesos/NombreRazonSocial" ContentHash="0Jy7knYzXE-rRUy-_-hv0A" DesignTimeRectangle="521, 541, 135, 36" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Descargar DOC ' class='v-btn__content' parentid='mainContent' tag='SPAN' /&gt;" Guid="02df59f4-2f2a-468a-b7c0-122f4beeb4d0" InformativeScreenshot="818616f51731c60f010f5dc08d34ba8e.jpg" Reference="ByYLRbU58ECDvEorwPR-xQ/lAO3lfNHDkKSo8e0I5Po6g" ScopeSelectorArgument="&lt;html app='firefox.exe' title='Consulta de Procesos por Nombre o Razón Social- Consejo Superior de la Judicatura' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                            </uix:NCheckState.Target>
+                          </uix:NCheckState>
+                        </Sequence>
+                      </ActivityAction>
+                    </uix:NApplicationCard.Body>
+                    <uix:NApplicationCard.CloseMode>
+                      <InArgument x:TypeArguments="uix:NAppCloseMode">
+                        <CSharpValue x:TypeArguments="uix:NAppCloseMode" sap2010:WorkflowViewState.IdRef="CSharpValue`1_35">UiPath.UIAutomationNext.Enums.NAppCloseMode.Always</CSharpValue>
+                      </InArgument>
+                    </uix:NApplicationCard.CloseMode>
+                    <uix:NApplicationCard.OCREngine>
+                      <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                        <ActivityFunc.Argument>
+                          <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                        </ActivityFunc.Argument>
+                      </ActivityFunc>
+                    </uix:NApplicationCard.OCREngine>
+                    <uix:NApplicationCard.TargetApp>
+                      <uix:TargetApp Area="1912, -8, 1382, 744" BrowserType="Firefox" ContentHash="3nhw1YjeIE2HbB4hKoFvKw" IconBase64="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" InformativeScreenshot="6c25f6cc5040a7a77252d530270c9f08.jpg" Reference="ByYLRbU58ECDvEorwPR-xQ/tOURqVRdWUSO-P5CXsUJiQ" Selector="&lt;html app='firefox.exe' title='Consulta de Procesos por Nombre o Razón Social- Consejo Superior de la Judicatura' /&gt;" Version="V2">
+                        <uix:TargetApp.Arguments>
+                          <InArgument x:TypeArguments="x:String" />
+                        </uix:TargetApp.Arguments>
+                        <uix:TargetApp.Url>
+                          <InArgument x:TypeArguments="x:String">
+                            <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_34">url_pag.ToString()</CSharpValue>
+                          </InArgument>
+                        </uix:TargetApp.Url>
+                        <uix:TargetApp.WorkingDirectory>
+                          <InArgument x:TypeArguments="x:String" />
+                        </uix:TargetApp.WorkingDirectory>
+                      </uix:TargetApp>
+                    </uix:NApplicationCard.TargetApp>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NApplicationCard>
+                </Sequence>
+              </ActivityAction>
+            </ui:RetryScope.ActivityBody>
+            <ui:RetryScope.Condition>
+              <ActivityFunc x:TypeArguments="x:Boolean">
+                <ui:CheckTrue ErrorMessage="{x:Null}" DisplayName="Check True" sap:VirtualizedContainerService.HintSize="602,131" sap2010:WorkflowViewState.IdRef="CheckTrue_2">
+                  <ui:CheckTrue.Expression>
+                    <InArgument x:TypeArguments="x:Boolean">
+                      <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_110">process_finished</CSharpValue>
+                    </InArgument>
+                  </ui:CheckTrue.Expression>
+                </ui:CheckTrue>
+              </ActivityFunc>
+            </ui:RetryScope.Condition>
+          </ui:RetryScope>
+        </Sequence>
+      </ui:InterruptibleWhile.Body>
+      <ui:InterruptibleWhile.Condition>
+        <CSharpValue x:TypeArguments="x:Boolean" DisplayName="C sharp value" sap2010:WorkflowViewState.IdRef="CSharpValue`1_122">error_sequence == false</CSharpValue>
+      </ui:InterruptibleWhile.Condition>
+    </ui:InterruptibleWhile>
+    <If sap:VirtualizedContainerService.HintSize="664,897" sap2010:WorkflowViewState.IdRef="If_2">
+      <If.Condition>
+        <InArgument x:TypeArguments="x:Boolean">
+          <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_123">error_sequence == true</CSharpValue>
+        </InArgument>
+      </If.Condition>
+      <If.Then>
+        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,742" sap2010:WorkflowViewState.IdRef="Sequence_26">
+          <Sequence.Variables>
+            <Variable x:TypeArguments="x:String" Name="date_error" />
+          </Sequence.Variables>
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <Assign sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_21">
+            <Assign.To>
+              <OutArgument x:TypeArguments="x:String">
+                <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_34">date_error</CSharpReference>
+              </OutArgument>
+            </Assign.To>
+            <Assign.Value>
+              <InArgument x:TypeArguments="x:String">
+                <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_131">TimeZoneInfo.ConvertTimeBySystemTimeZoneId(DateTime.UtcNow, "SA Pacific Standard Time").ToString("yyyyMMdd HH:mm")</CSharpValue>
+              </InArgument>
+            </Assign.Value>
+          </Assign>
+          <uga:SendEmailConnections ArgumentAttachmentPaths="{x:Null}" ArgumentAttachments="{x:Null}" AttachmentPaths="{x:Null}" Bcc="{x:Null}" Cc="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" ReplyTo="{x:Null}" SingleAttachment="{x:Null}" TextBody="{x:Null}" AttachmentInputMode="UseExisting" AuthScopesInvalid="False" ConnectionId="df3d61c7-ff66-4343-8024-a74e61f355f4" DisplayName="Send Email" sap:VirtualizedContainerService.HintSize="416,393" sap2010:WorkflowViewState.IdRef="SendEmailConnections_8" Importance="Normal" InputType="HTML" SaveAsDraft="True" UseConnectionService="True">
+            <uga:SendEmailConnections.Attachments>
+              <InArgument x:TypeArguments="scg:IEnumerable(upr:IResource)" />
+            </uga:SendEmailConnections.Attachments>
+            <uga:SendEmailConnections.AttachmentsBackup>
+              <usau:BackupSlot x:TypeArguments="ugage:AttachmentInputMode" StoredValue="UseExisting">
+                <usau:BackupSlot.BackupValues>
+                  <scg:Dictionary x:TypeArguments="ugage:AttachmentInputMode, scg:List(x:Object)" />
+                </usau:BackupSlot.BackupValues>
+              </usau:BackupSlot>
+            </uga:SendEmailConnections.AttachmentsBackup>
+            <uga:SendEmailConnections.Body>
+              <InArgument x:TypeArguments="x:String">
+                <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_132" xml:space="preserve">"Razón: "+ mail_tcc_body+ "   -  Fecha: "+date_error</CSharpValue>
+              </InArgument>
+            </uga:SendEmailConnections.Body>
+            <uga:SendEmailConnections.InputTypeBackup>
+              <usau:BackupSlot x:TypeArguments="ugage:BodyInputType" StoredValue="HTML">
+                <usau:BackupSlot.BackupValues>
+                  <scg:Dictionary x:TypeArguments="ugage:BodyInputType, scg:List(x:Object)" />
+                </usau:BackupSlot.BackupValues>
+              </usau:BackupSlot>
+            </uga:SendEmailConnections.InputTypeBackup>
+            <uga:SendEmailConnections.Subject>
+              <InArgument x:TypeArguments="x:String">
+                <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_126">mail_tcc_subject.ToString()</CSharpValue>
+              </InArgument>
+            </uga:SendEmailConnections.Subject>
+            <uga:SendEmailConnections.To>
+              <InArgument x:TypeArguments="scg:IEnumerable(x:String)">
+                <CSharpValue x:TypeArguments="scg:IEnumerable(x:String)" sap2010:WorkflowViewState.IdRef="CSharpValue`1_125">new List&lt;string&gt; { mail_tcc }</CSharpValue>
+              </InArgument>
+            </uga:SendEmailConnections.To>
+          </uga:SendEmailConnections>
+          <TerminateWorkflow DisplayName="Terminate Workflow" sap:VirtualizedContainerService.HintSize="416,114" sap2010:WorkflowViewState.IdRef="TerminateWorkflow_4">
+            <TerminateWorkflow.Reason>
+              <InArgument x:TypeArguments="x:String">
+                <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_128">"Se ha enviado un error al correo " + mail_tcc.ToString()</CSharpValue>
+              </InArgument>
+            </TerminateWorkflow.Reason>
+          </TerminateWorkflow>
+        </Sequence>
+      </If.Then>
+      <If.Else>
+        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,25" sap2010:WorkflowViewState.IdRef="Sequence_27">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+        </Sequence>
+      </If.Else>
+    </If>
+  </Sequence>
+</Activity>
