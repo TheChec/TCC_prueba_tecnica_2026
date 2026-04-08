@@ -178,7 +178,7 @@
       <AssemblyReference>System.Text.RegularExpressions</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence sap:VirtualizedContainerService.HintSize="1048,8696" sap2010:WorkflowViewState.IdRef="Sequence_3">
+  <Sequence sap:VirtualizedContainerService.HintSize="1117.2,8732" sap2010:WorkflowViewState.IdRef="Sequence_3">
     <Sequence.Variables>
       <Variable x:TypeArguments="snm:MailMessage" Name="mail_data" />
       <Variable x:TypeArguments="x:String" Name="client_name" />
@@ -198,7 +198,7 @@
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <ugagt:NewEmailReceived ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" Filter="{x:Null}" JobData="{x:Null}" AuthScopesInvalid="False" BrowserFolderId="INBOX" BrowserFolderName="Inbox" ConnectionId="df3d61c7-ff66-4343-8024-a74e61f355f4" DisplayName="Email Received" FilterExpression="(ParentFolders[?ID=='INBOX'])" sap:VirtualizedContainerService.HintSize="664,259" sap2010:WorkflowViewState.IdRef="NewEmailReceived_2" IncludeAttachments="False" MarkAsRead="False" UseConnectionService="True" WithAttachmentsOnly="False">
+    <ugagt:NewEmailReceived ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" Filter="{x:Null}" JobData="{x:Null}" AuthScopesInvalid="False" BrowserFolderId="INBOX" BrowserFolderName="Inbox" ConnectionId="df3d61c7-ff66-4343-8024-a74e61f355f4" DisplayName="Email Received" FilterExpression="(ParentFolders[?ID=='INBOX'])" sap:VirtualizedContainerService.HintSize="664,257.6" sap2010:WorkflowViewState.IdRef="NewEmailReceived_2" IncludeAttachments="False" MarkAsRead="False" UseConnectionService="True" WithAttachmentsOnly="False">
       <ugagt:NewEmailReceived.Folder>
         <ugagm:TriggerFolderArgument ConnectionDescriptor="{x:Null}" BrowserFolderId="INBOX" BrowserFolderName="Inbox" ConnectionKey="df3d61c7-ff66-4343-8024-a74e61f355f4" InputMode="Browse">
           <ugagm:TriggerFolderArgument.Backup>
@@ -236,7 +236,7 @@
         </InArgument>
       </ugagt:NewEmailReceived.UiPathEventObjectType>
     </ugagt:NewEmailReceived>
-    <Assign sap:VirtualizedContainerService.HintSize="664,175" sap2010:WorkflowViewState.IdRef="Assign_18">
+    <Assign sap:VirtualizedContainerService.HintSize="664,174.4" sap2010:WorkflowViewState.IdRef="Assign_18">
       <Assign.To>
         <OutArgument x:TypeArguments="x:Boolean">
           <CSharpReference x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpReference`1_29">error_sequence</CSharpReference>
@@ -246,7 +246,7 @@
         <InArgument x:TypeArguments="x:Boolean">False</InArgument>
       </Assign.Value>
     </Assign>
-    <Assign sap:VirtualizedContainerService.HintSize="664,175" sap2010:WorkflowViewState.IdRef="Assign_23">
+    <Assign sap:VirtualizedContainerService.HintSize="664,174.4" sap2010:WorkflowViewState.IdRef="Assign_23">
       <Assign.To>
         <OutArgument x:TypeArguments="x:String">
           <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_35">mail_tcc</CSharpReference>
@@ -254,11 +254,11 @@
       </Assign.To>
       <Assign.Value>
         <InArgument x:TypeArguments="x:String">
-          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_133">"chechoosorio@hotmail.com"</CSharpValue>
+          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_142">"jhrey@tcc.com.co"</CSharpValue>
         </InArgument>
       </Assign.Value>
     </Assign>
-    <Assign sap:VirtualizedContainerService.HintSize="664,175" sap2010:WorkflowViewState.IdRef="Assign_24">
+    <Assign sap:VirtualizedContainerService.HintSize="664,174.4" sap2010:WorkflowViewState.IdRef="Assign_24">
       <Assign.To>
         <OutArgument x:TypeArguments="x:String">
           <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_36">url_pag</CSharpReference>
@@ -270,9 +270,9 @@
         </InArgument>
       </Assign.Value>
     </Assign>
-    <ui:InterruptibleWhile CurrentIndex="{x:Null}" DisplayName="While" sap:VirtualizedContainerService.HintSize="664,6992" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_1">
+    <ui:InterruptibleWhile CurrentIndex="{x:Null}" DisplayName="While" sap:VirtualizedContainerService.HintSize="664,7031.2" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_2">
       <ui:InterruptibleWhile.Body>
-        <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="662,6861" sap2010:WorkflowViewState.IdRef="Sequence_25">
+        <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="662,6901" sap2010:WorkflowViewState.IdRef="Sequence_28">
           <sap:WorkflowViewStateService.ViewState>
             <scg:Dictionary x:TypeArguments="x:String, x:Object">
               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -297,6 +297,12 @@
 String.IsNullOrWhiteSpace(System.Text.RegularExpressions.Regex.Replace(client_name, @"[\\/:*?""&lt;&gt;|]", "").Trim()) == true</CSharpValue>
               </InArgument>
             </If.Condition>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
             <If.Then>
               <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,401" sap2010:WorkflowViewState.IdRef="Sequence_24">
                 <sap:WorkflowViewStateService.ViewState>
@@ -351,22 +357,22 @@ String.IsNullOrWhiteSpace(System.Text.RegularExpressions.Regex.Replace(client_na
               </InArgument>
             </Assign.Value>
           </Assign>
-          <ui:RetryScope LogRetriedExceptions="{x:Null}" RetriedExceptionsLogLevel="{x:Null}" DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="628,5886" sap2010:WorkflowViewState.IdRef="RetryScope_2" RetryInterval="00:00:05">
+          <ui:RetryScope LogRetriedExceptions="{x:Null}" RetriedExceptionsLogLevel="{x:Null}" DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="628,5926" sap2010:WorkflowViewState.IdRef="RetryScope_2" RetryInterval="00:00:05">
             <ui:RetryScope.ActivityBody>
               <ActivityAction>
-                <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="626,5607" sap2010:WorkflowViewState.IdRef="Sequence_19">
+                <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="626,5647" sap2010:WorkflowViewState.IdRef="Sequence_19">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
-                  <uix:NApplicationCard AttachMode="SingleWindow" DisplayName="Firefox Consulta de Procesos por Nombre o Raz" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="592,5547" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="Simulate" ScopeGuid="c72ad868-c011-4df2-b001-85fc3970728e" Version="V2" WindowResize="Maximize">
+                  <uix:NApplicationCard AttachMode="SingleWindow" DisplayName="Firefox Consulta de Procesos por Nombre o Raz" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="592,5587" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="Simulate" ScopeGuid="c72ad868-c011-4df2-b001-85fc3970728e" Version="V2" WindowResize="Maximize">
                     <uix:NApplicationCard.Body>
                       <ActivityAction x:TypeArguments="x:Object">
                         <ActivityAction.Argument>
                           <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
                         </ActivityAction.Argument>
-                        <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="590,5353" sap2010:WorkflowViewState.IdRef="Sequence_1">
+                        <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="590,5393" sap2010:WorkflowViewState.IdRef="Sequence_1">
                           <sap:WorkflowViewStateService.ViewState>
                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -472,9 +478,9 @@ String.IsNullOrWhiteSpace(System.Text.RegularExpressions.Regex.Replace(client_na
                               </uix:TargetAnchorable>
                             </uix:NClick.Target>
                           </uix:NClick>
-                          <uix:NCheckState DisplayName="Check App State 'Descargar DOC(1)'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="556,3955" sap2010:WorkflowViewState.IdRef="NCheckState_3" ScopeIdentifier="c72ad868-c011-4df2-b001-85fc3970728e" Timeout="10" Version="V5">
+                          <uix:NCheckState DisplayName="Check App State 'Descargar DOC(1)'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="556,3995" sap2010:WorkflowViewState.IdRef="NCheckState_3" ScopeIdentifier="c72ad868-c011-4df2-b001-85fc3970728e" Timeout="10" Version="V5">
                             <uix:NCheckState.IfExists>
-                              <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="554,3218" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                              <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="554,3258" sap2010:WorkflowViewState.IdRef="Sequence_12">
                                 <sap:WorkflowViewStateService.ViewState>
                                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -515,7 +521,7 @@ String.IsNullOrWhiteSpace(System.Text.RegularExpressions.Regex.Replace(client_na
                                   </uix:NClick.Target>
                                 </uix:NClick>
                                 <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="520,123" sap2010:WorkflowViewState.IdRef="Delay_2" />
-                                <ui:GetLastDownloadedFile FileResource="{x:Null}" IgnoreFiles="{x:Null}" DisplayName="Wait for Download" sap:VirtualizedContainerService.HintSize="520,1258" sap2010:WorkflowViewState.IdRef="GetLastDownloadedFile_2" Timeout="10">
+                                <ui:GetLastDownloadedFile FileResource="{x:Null}" IgnoreFiles="{x:Null}" DisplayName="Wait for Download" sap:VirtualizedContainerService.HintSize="520,1298" sap2010:WorkflowViewState.IdRef="GetLastDownloadedFile_2" Timeout="10">
                                   <ui:GetLastDownloadedFile.Body>
                                     <ActivityAction>
                                       <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="486,966" sap2010:WorkflowViewState.IdRef="Sequence_9">
@@ -655,11 +661,11 @@ String.IsNullOrWhiteSpace(System.Text.RegularExpressions.Regex.Replace(client_na
                                   </Assign.To>
                                   <Assign.Value>
                                     <InArgument x:TypeArguments="x:String">
-                                      <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_55">client_name.ToString() + url_pag + DateTime.Now</CSharpValue>
+                                      <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_139" xml:space="preserve">"Nombre del cliente: "+client_name.ToString() +" -  La información fue consultada en ("+ url_pag +")   -  Fecha:  "+ DateTime.Now</CSharpValue>
                                     </InArgument>
                                   </Assign.Value>
                                 </Assign>
-                                <uga:SendEmailConnections ArgumentAttachmentPaths="{x:Null}" ArgumentAttachments="{x:Null}" AttachmentPaths="{x:Null}" Bcc="{x:Null}" Cc="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" ReplyTo="{x:Null}" SingleAttachment="{x:Null}" TextBody="{x:Null}" AttachmentInputMode="UseExisting" AuthScopesInvalid="False" ConnectionId="df3d61c7-ff66-4343-8024-a74e61f355f4" DisplayName="Send Email" sap:VirtualizedContainerService.HintSize="520,493" sap2010:WorkflowViewState.IdRef="SendEmailConnections_5" Importance="Normal" InputType="HTML" SaveAsDraft="True" UseConnectionService="True">
+                                <uga:SendEmailConnections ArgumentAttachmentPaths="{x:Null}" ArgumentAttachments="{x:Null}" AttachmentPaths="{x:Null}" Bcc="{x:Null}" Cc="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" ReplyTo="{x:Null}" SingleAttachment="{x:Null}" TextBody="{x:Null}" AttachmentInputMode="UseExisting" AuthScopesInvalid="False" ConnectionId="df3d61c7-ff66-4343-8024-a74e61f355f4" DisplayName="Send Email" sap:VirtualizedContainerService.HintSize="520,493" sap2010:WorkflowViewState.IdRef="SendEmailConnections_5" Importance="Normal" InputType="HTML" SaveAsDraft="False" UseConnectionService="True">
                                   <uga:SendEmailConnections.Attachments>
                                     <InArgument x:TypeArguments="scg:IEnumerable(upr:IResource)">
                                       <CSharpValue x:TypeArguments="scg:IEnumerable(upr:IResource)" sap2010:WorkflowViewState.IdRef="CSharpValue`1_64">new List&lt;UiPath.Platform.ResourceHandling.IResource&gt; { doc_file_renamed }</CSharpValue>
@@ -795,11 +801,17 @@ String.IsNullOrWhiteSpace(System.Text.RegularExpressions.Regex.Replace(client_na
                 </ui:CheckTrue>
               </ActivityFunc>
             </ui:RetryScope.Condition>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
           </ui:RetryScope>
         </Sequence>
       </ui:InterruptibleWhile.Body>
       <ui:InterruptibleWhile.Condition>
-        <CSharpValue x:TypeArguments="x:Boolean" DisplayName="C sharp value" sap2010:WorkflowViewState.IdRef="CSharpValue`1_122">error_sequence == false</CSharpValue>
+        <CSharpValue x:TypeArguments="x:Boolean" DisplayName="C sharp value" sap2010:WorkflowViewState.IdRef="CSharpValue`1_141">error_sequence == false &amp;&amp; process_finished == false</CSharpValue>
       </ui:InterruptibleWhile.Condition>
     </ui:InterruptibleWhile>
     <If sap:VirtualizedContainerService.HintSize="664,897" sap2010:WorkflowViewState.IdRef="If_2">
@@ -830,7 +842,7 @@ String.IsNullOrWhiteSpace(System.Text.RegularExpressions.Regex.Replace(client_na
               </InArgument>
             </Assign.Value>
           </Assign>
-          <uga:SendEmailConnections ArgumentAttachmentPaths="{x:Null}" ArgumentAttachments="{x:Null}" AttachmentPaths="{x:Null}" Bcc="{x:Null}" Cc="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" ReplyTo="{x:Null}" SingleAttachment="{x:Null}" TextBody="{x:Null}" AttachmentInputMode="UseExisting" AuthScopesInvalid="False" ConnectionId="df3d61c7-ff66-4343-8024-a74e61f355f4" DisplayName="Send Email" sap:VirtualizedContainerService.HintSize="416,393" sap2010:WorkflowViewState.IdRef="SendEmailConnections_8" Importance="Normal" InputType="HTML" SaveAsDraft="True" UseConnectionService="True">
+          <uga:SendEmailConnections ArgumentAttachmentPaths="{x:Null}" ArgumentAttachments="{x:Null}" AttachmentPaths="{x:Null}" Bcc="{x:Null}" Cc="{x:Null}" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" ReplyTo="{x:Null}" SingleAttachment="{x:Null}" TextBody="{x:Null}" AttachmentInputMode="UseExisting" AuthScopesInvalid="False" ConnectionId="df3d61c7-ff66-4343-8024-a74e61f355f4" DisplayName="Send Email" sap:VirtualizedContainerService.HintSize="416,393" sap2010:WorkflowViewState.IdRef="SendEmailConnections_8" Importance="Normal" InputType="HTML" SaveAsDraft="False" UseConnectionService="True">
             <uga:SendEmailConnections.Attachments>
               <InArgument x:TypeArguments="scg:IEnumerable(upr:IResource)" />
             </uga:SendEmailConnections.Attachments>
