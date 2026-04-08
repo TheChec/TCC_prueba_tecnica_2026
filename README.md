@@ -82,32 +82,6 @@ El robot monitorea una bandeja de entrada de Gmail mediante un Event Trigger. Cu
              └──────────────────────────────────────────────────┘
 ```
 
-### Capturas de pantalla de la ejecución
-
-**Trigger activo en Orchestrator:**
-
-![Event Trigger configurado en Orchestrator](screenshots/01_orchestrator_trigger.png)
-
-**Formulario de consulta Rama Judicial con nombre ingresado:**
-
-![Formulario Rama Judicial](screenshots/02_rama_judicial_formulario.png)
-
-**Selección del sexto resultado:**
-
-![Sexto resultado seleccionado](screenshots/03_sexto_resultado.png)
-
-**Detalle del proceso y descarga DOC:**
-
-![Detalle del proceso](screenshots/04_detalle_proceso_descarga.png)
-
-**Correo enviado con adjunto:**
-
-![Correo enviado exitosamente](screenshots/05_correo_enviado.png)
-
-**Log de ejecución exitosa en Orchestrator:**
-
-![Log Orchestrator](screenshots/06_log_orchestrator.png)
-
 ---
 
 ## 3. Cómo configurar y ejecutar el bot
